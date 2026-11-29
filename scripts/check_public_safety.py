@@ -99,6 +99,8 @@ APPROVED_PATHS = frozenset(
         "docs/releases/repair-workspace-2.15.1.md",
         "docs/releases/repair-payment-review-2.15.2.md",
         "docs/releases/archive-filter-counts-2026-11-19.md",
+        "docs/releases/filter-count-visibility-2026-11-28.md",
+        "docs/releases/filter-prewarm-reuse-2026-11-28.md",
         "docs/releases/administrative-access-2026-11-19.md",
         "docs/releases/php-error-log-retention-2026-11-19.md",
         "docs/releases/manage-metric-comparison-2026-11-19.md",

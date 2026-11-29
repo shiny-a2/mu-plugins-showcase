@@ -1,6 +1,6 @@
-# Count requests only while the filter is open — prepared
+# Count requests only while the filter is open
 
-Prepared on November 28, 2026; installation remains pending coordination.
+Released on November 29, 2026. The archive now serves the script through a content-addressed URL. The previous asset remains available to cached pages.
 
 The current filter can request a result count while its modal is closed. The prepared guard prevents dispatch in that state, cancels scheduled work when closing, and rejects an older response after a newer selection. Counts still refresh while the modal is open.
 
