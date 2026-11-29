@@ -2028,3 +2028,9 @@ Grouped the original read-only membership views in the isolated preview and adde
 ### Order correction refunds — November 25, 2026
 
 Version 1.7.2 keeps the calculated refund separate from the amount an operator records as paid. Two operators trying to undo the same correction can now restore the order only once. In a WooCommerce test, simultaneous requests restored one product line, one shipping line and one stock adjustment. The deployed plugin and its undo handler were verified on the store.
+
+## 2026-11-29 — Archive filters, repair queues and online availability
+
+- Closing an archive filter cancels pending counts. A late response can no longer replace the count for a newer selection.
+- The repair workspace refreshes the relevant queue after staff record a marketplace decision, including when an earlier response was cached.
+- Online quantity limits now reflect the sources eligible for web sale. Branch stock remains recorded for physical operations. A local WooCommerce test covered competing reservations for the last eligible unit and return of that unit to its original branch after cancellation.
