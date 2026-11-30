@@ -1,5 +1,9 @@
 # Update history
 
+## 2026-11-30 — Club credit on manually entered orders
+
+Prepared a pilot that lets authorized staff apply club credit during order entry and keeps the amount visible separately from discounts. Synthetic tests covered role access, competing edits, repeated submissions and reversals. Live activation is pending licensed invoice-print verification.
+
 ## 2026-11-28 — Reconcile a sold-out catalog listing
 
 - Prepared two existing inventory import paths to record exact input evidence. Fifteen focused staging checks covered receipt renewal, a concurrent branch writer, an active WooCommerce reservation and preservation of valid availability after an interrupted write. Production activation of the import changes remains pending source verification.
