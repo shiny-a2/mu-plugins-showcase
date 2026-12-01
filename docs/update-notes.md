@@ -2,7 +2,7 @@
 
 ## 2026-12-01 — Manual orders remain outside checkout expiry
 
-Fixed a boundary between staff-entered orders and abandoned checkout recovery. The checkout watchdog could expire an unpaid manual order after 31 minutes and release its reserved club credit. Staff-entered orders are now excluded from that timeout and recovery message; ordinary unpaid checkout orders keep their existing expiry. Synthetic checks exercised the scheduled action, watchdog and stock-hold paths, and the installed guard recognized the affected manual order. A payment-dependent correction of that existing invoice remains under review.
+Fixed a boundary between staff-entered orders and abandoned checkout recovery. The checkout watchdog could expire an unpaid manual order after 31 minutes and release its reserved club credit. Staff-entered orders are now excluded from that timeout and recovery message; ordinary unpaid checkout orders keep their existing expiry. Synthetic checks exercised the scheduled action, watchdog and stock-hold paths, and the installed guard recognized the affected manual order. After the owner confirmed payment, that invoice gained separate express-shipping and club-credit rows. Its total and wallet ledger match; rollback remains available.
 
 ## 2026-12-01 — Authorized staff order access
 
