@@ -1,5 +1,13 @@
 # Update history
 
+## 2026-12-01 — Authorized staff order access
+
+Expanded the manual-order and counter wallet workflow from its owner pilot to existing authorized staff. Each counter account keeps its assigned branch boundaries; no new staff permissions were granted. The order shows delivery cost and club credit separately, while the counter form supports point conversion before an invoice deduction. Existing account checks and a saved pilot scope provide a reversible rollout.
+
+## 2026-12-01 — Sale protection for recovery offers
+
+Stopped the coupon-bearing abandoned-cart message for a discounted product or an abandoned order containing a discounted item. Recovery coupons now exclude sale products, including previously issued recovery offers. Synthetic checks covered mixed baskets, historical sale prices, full-price items and the existing recovery link. The single-file release has a verified backup for rollback; no test message was sent to a customer.
+
 ## 2026-12-01 — Manual orders and counter wallet credit
 
 Activated a single-account staff pilot for finding club balances by mobile number, selecting a configured delivery rate and showing wallet credit separately on a manual order. At the counter, staff can convert points and deduct wallet credit in the same invoice form. Synthetic browser checks verified the totals, duplicate protection and recovery after a failed write. Post-install checks confirmed that the intended staff access and signed-out restrictions were in place.
