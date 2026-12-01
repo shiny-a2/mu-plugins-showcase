@@ -1,5 +1,9 @@
 # Update history
 
+## 2026-12-01 — Manual orders and counter wallet credit
+
+Activated a single-account staff pilot for finding club balances by mobile number, selecting a configured delivery rate and showing wallet credit separately on a manual order. At the counter, staff can convert points and deduct wallet credit in the same invoice form. Synthetic browser checks verified the totals, duplicate protection and recovery after a failed write. Post-install checks confirmed that the intended staff access and signed-out restrictions were in place.
+
 ## 2026-11-30 — Club credit on manually entered orders
 
 Prepared a pilot that lets authorized staff apply club credit during order entry and keeps the amount visible separately from discounts. Synthetic tests covered role access, competing edits, repeated submissions and reversals. Live activation is pending licensed invoice-print verification.
