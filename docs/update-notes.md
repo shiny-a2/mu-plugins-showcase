@@ -1,5 +1,9 @@
 # Update history
 
+## 2026-12-01 — Manual orders remain outside checkout expiry
+
+Fixed a boundary between staff-entered orders and abandoned checkout recovery. The checkout watchdog could expire an unpaid manual order after 31 minutes and release its reserved club credit. Staff-entered orders are now excluded from that timeout and recovery message; ordinary unpaid checkout orders keep their existing expiry. Synthetic checks exercised the scheduled action, watchdog and stock-hold paths, and the installed guard recognized the affected manual order. A payment-dependent correction of that existing invoice remains under review.
+
 ## 2026-12-01 — Authorized staff order access
 
 Expanded the manual-order and counter wallet workflow from its owner pilot to existing authorized staff. Each counter account keeps its assigned branch boundaries; no new staff permissions were granted. The order shows delivery cost and club credit separately, while the counter form supports point conversion before an invoice deduction. Existing account checks and a saved pilot scope provide a reversible rollout.
