@@ -98,6 +98,7 @@ APPROVED_PATHS = frozenset(
         "docs/releases/desk-controls-1.6.1.md",
         "docs/releases/apps-integration-2026-11-05.md",
         "docs/releases/unbox-commissioning-1.2.0.md",
+        "docs/releases/unbox-free-post-1.2.1.md",
         "docs/releases/wrist-studio-2.0.2.md",
         "docs/releases/wrist-studio-2.0.6-preparation.md",
         "docs/releases/wrist-studio-2.0.8-preparation.md",
