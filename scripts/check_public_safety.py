@@ -23,6 +23,15 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 # something that arrives by accident with a git add -A.
 APPROVED_PATHS = frozenset(
     {
+        "docs/releases/archived-product-id-redirect-1.0.0.md",
+        "docs/releases/catalogue-import-reliability-1.2.1.md",
+        "docs/releases/photoshop-scheduled-templates-22.1.7-candidate.md",
+        "docs/releases/reviewed-jewelry-types-1.3.0-candidate.md",
+        "docs/releases/scoped-photoshop-render-candidate-20261201.md",
+        "docs/releases/set-catalogue-media-1.0.0-candidate.md",
+        "docs/releases/supplier-cron-read-3.4.10-candidate.md",
+        "docs/releases/supplier-cron-read-3.4.10.md",
+        "docs/releases/wrist-catalogue-media-candidate.md",
         "docs/releases/carousel-background-discovery-2026-11-25.md",
         "docs/releases/cache-warmer-load-deferral-2026-11-25.md",
         "docs/update-notes-october-2026-archive.md",
