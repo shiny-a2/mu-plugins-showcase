@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Comparing older Omax models
+
+The collection guide used a price range and stock counts that could become outdated as the catalogue changed. The revised text explains how to match a model reference and compare watches in similar condition. It also distinguishes the origin of the movement from where the watch was assembled. The sales terms and link to the brand history stay in place.
+
 ### Reading prices in the Omega collection
 
 Watch and bracelet listings can appear side by side. The revised guide asks shoppers to check the item type and model reference before comparing prices. It also points readers interested in the Omega and Swatch collaboration to its own collection. The edit replaces a fixed price range and availability claim while leaving product listings unchanged.
