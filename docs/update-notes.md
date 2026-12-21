@@ -1,5 +1,9 @@
 # Update history
 
+## 2026-12-21 — Choosing a watch for everyday use
+
+The women's watch category now suggests comparing two dials in ordinary room light at the distance you normally check the time. This gives shoppers a practical way to judge readability. We verified the updated paragraph on mobile and desktop responses. The product listings and the rest of the guide were left in place.
+
 ## 2026-12-21 — Clearer watch buying advice
 
 The Elegangs category now helps shoppers compare watch case sizes and check whether a listed price covers one watch or a pair. The update preserves the existing link to matching pairs. We checked the published paragraph on mobile and desktop responses. Pricing and inventory data stayed unchanged.
