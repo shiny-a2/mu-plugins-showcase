@@ -1,5 +1,9 @@
 # Update history
 
+## 2026-12-21 — Clearer watch buying advice
+
+The Elegangs category now helps shoppers compare watch case sizes and check whether a listed price covers one watch or a pair. The update preserves the existing link to matching pairs. We checked the published paragraph on mobile and desktop responses. Pricing and inventory data stayed unchanged.
+
 ## 2026-12-21 — Product FAQ link checks
 
 The review build keeps brand history links focused on guides. It omits the question when a guide is unavailable and refreshes older answers on the next render. Offline checks covered both themes, phone and desktop widths, and keyboard and pointer interaction. Live rollout is pending.
