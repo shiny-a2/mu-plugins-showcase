@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Reading prices in the Omega collection
+
+Watch and bracelet listings can appear side by side. The revised guide asks shoppers to check the item type and model reference before comparing prices. It also points readers interested in the Omega and Swatch collaboration to its own collection. The edit replaces a fixed price range and availability claim while leaving product listings unchanged.
+
 ### Comparing G-Shock watches
 
 The buying guide repeated an old starting price and model count in four places. The revised copy helps shoppers compare watches by model code, features and case length. The change leaves prices and stock records untouched. Checks cover both text blocks, their headings and links, and a neighboring collection.
