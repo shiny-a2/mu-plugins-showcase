@@ -1,5 +1,11 @@
 # MU Plugins Showcase
 
+## December 22 update
+
+### Going from the G-Shock guide to the right watches
+
+Both catalogue buttons in the G-Shock history article led to the general watch collection. The updated links go straight to G-Shock watches. The checks follow the route through to a specific model and cover keyboard navigation on both buttons.
+
 ## December 21 updates
 
 ### Finding Roamer watches from the brand guide
