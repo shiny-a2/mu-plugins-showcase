@@ -1,6 +1,10 @@
 # MU Plugins Showcase
 
-## December 22 update
+## December 22 updates
+
+### Comparing G-Shock watches
+
+The buying guide repeated an old starting price and model count in four places. The revised copy helps shoppers compare watches by model code, features and case length. The change leaves prices and stock records untouched. Checks cover both text blocks, their headings and links, and a neighboring collection.
 
 ### Going from the G-Shock guide to the right watches
 
