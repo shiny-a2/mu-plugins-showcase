@@ -2,6 +2,10 @@
 
 ## December 21 updates
 
+### Checking the fit of a replacement watch strap
+
+A brand name alone cannot tell a shopper whether a strap fits. The revised answer distinguishes a decorative bracelet from a replacement strap and asks shoppers to check their watch model and the attachment type. The visible answer and structured FAQ use the same wording.
+
 ### Checking a wedding gift before ordering
 
 A photo of two watches can make a single-watch listing look like a pair. The matching watches guide asks shoppers to check the item count and each model in the listing before ordering a gift for two. Only the wedding advice paragraph changes.
