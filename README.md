@@ -2,6 +2,10 @@
 
 ## December 21 updates
 
+### Finding Roamer watches from the brand guide
+
+The Roamer guide’s catalogue button used to take readers to Rado watches. The correction points it to the Roamer collection and keeps the article and button text intact. Both pages loaded successfully, so the check also compares the brand on the button with the heading at the destination.
+
 ### A more accurate watch FAQ
 
 On one watch page, a question about brand history linked to a different watch. This correction hides that misleading answer for visitors while keeping the other six answers intact. Checks cover older cached answers, freshly generated answers and a second watch with a valid history link.
