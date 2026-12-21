@@ -2,6 +2,10 @@
 
 ## December 21 updates
 
+### Comparing two watches for daily wear
+
+The selection guide promised ten brands but listed nine. The revised introduction gives shoppers a practical comparison instead. For a watch worn under a sleeve, check each model’s case thickness against a watch that already feels comfortable. The existing brand links stay in place.
+
 ### Checking the fit of a replacement watch strap
 
 A brand name alone cannot tell a shopper whether a strap fits. The revised answer distinguishes a decorative bracelet from a replacement strap and asks shoppers to check their watch model and the attachment type. The visible answer and structured FAQ use the same wording.
