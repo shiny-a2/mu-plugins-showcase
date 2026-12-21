@@ -2,6 +2,10 @@
 
 ## December 21 updates
 
+### A more accurate watch FAQ
+
+On one watch page, a question about brand history linked to a different watch. This correction hides that misleading answer for visitors while keeping the other six answers intact. Checks cover older cached answers, freshly generated answers and a second watch with a valid history link.
+
 ### Comparing two watches for daily wear
 
 The selection guide promised ten brands but listed nine. The revised introduction gives shoppers a practical comparison instead. For a watch worn under a sleeve, check each model’s case thickness against a watch that already feels comfortable. The existing brand links stay in place.
