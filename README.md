@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Pocket watch guide preview
+
+A draft buying guide helps readers compare similar pocket watches by condition and documented case material. A silver finish alone cannot identify the metal. An offline check confirms the edit leaves the surrounding sales terms untouched and can be reversed exactly. The draft is awaiting publication.
+
 ### Installment directory 1.4.4
 
 The mobile and desktop footers now share a list of seven payment guides. Removing four outdated offers from the directory helps shoppers avoid starting an application with a former partner. The online payment guide remains available. Keyboard checks cover the links in both light and dark themes.
