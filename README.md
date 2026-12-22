@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### A clearer label for the Cartier collection
+
+The label above the filters now names the women's and men's Cartier models. It replaces an unrelated Gucci dealership reference that could confuse shoppers about which collection they were browsing.
+
 ### Choosing an Omega bracelet
 
 Shoppers looking at jewellery were seeing advice about watch cases and movements. The revised guide explains how to compare bracelet colours and model codes, check wrist size and request a price when a listing calls for an enquiry. The product cards and sales terms stay unchanged.
