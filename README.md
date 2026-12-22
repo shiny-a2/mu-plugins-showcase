@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Understanding Swarovski listings
+
+The guide explains availability alerts and how to compare offers when a listing has no price. A 38 mm case gives shoppers a concrete comparison, and the FAQ explains why appearance alone cannot establish authenticity.
+
 ### Comparing Michael Kors watches
 
 The guide compares 26 mm and 40 mm cases against a watch the shopper already wears. The updated FAQ explains which features can affect price and why appearance alone cannot establish authenticity.
