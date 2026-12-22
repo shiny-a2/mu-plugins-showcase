@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Swatch collection navigation
+
+The label above the filters now identifies Swatch watch models. It covers both collaborations and the wider range, so shoppers can move past the first page without seeing an unrelated Gucci dealership reference.
+
 ### A clearer label for the Omega collection
 
 The Omega collection includes bracelets alongside watches. A single product label replaces an unrelated Gucci dealership reference above the filters and fits all three pages, including the last page with a single item.
