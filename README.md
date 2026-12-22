@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Installment directory 1.4.4
+
+The mobile and desktop footers now share a list of seven payment guides. Removing four outdated offers from the directory helps shoppers avoid starting an application with a former partner. The online payment guide remains available. Keyboard checks cover the links in both light and dark themes.
+
 ### Understanding Swarovski listings
 
 The guide explains availability alerts and how to compare offers when a listing has no price. A 38 mm case gives shoppers a concrete comparison, and the FAQ explains why appearance alone cannot establish authenticity.
