@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Choosing an Omega bracelet
+
+Shoppers looking at jewellery were seeing advice about watch cases and movements. The revised guide explains how to compare bracelet colours and model codes, check wrist size and request a price when a listing calls for an enquiry. The product cards and sales terms stay unchanged.
+
 ### Comparing older Omax models
 
 The collection guide used a price range and stock counts that could become outdated as the catalogue changed. The revised text explains how to match a model reference and compare watches in similar condition. It also distinguishes the origin of the movement from where the watch was assembled. The sales terms and link to the brand history stay in place.
