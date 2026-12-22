@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Comparing Calvin Klein watches
+
+The buying guide compares 38 mm and 38.5 mm cases and explains how to compare prices for the same model. It also explains why a matching code and the weight of a watch cannot prove authenticity on their own. Shoppers can check the model specifications and ask for a traceable proof of purchase.
+
 ### Matching a watch to jewelry
 
 The women’s watch guide compares two 24 mm Hanowa models. One pairs a rose gold dial with a matching strap. The other combines a silver dial with a two-tone strap. The comparison describes colors and helps shoppers choose a style.
