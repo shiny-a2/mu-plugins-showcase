@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Archive filters 1.6.8-rc11 · Returning to the watch list
+
+When a saved filter opens an empty page, shoppers can return to the first page or follow a numbered link without losing their sort order. If the in-stock filter leaves the Rado collection empty, a single link clears it. The empty message stays separate from product cards so shoppers can distinguish a search result from a watch for sale.
+
 ### Comparing pocket watches
 
 The new guide explains why two pocket watches with a silver finish may have different case materials. Shoppers can compare similar watches in similar condition and look for documentation before drawing conclusions about material or age. The edit removes a price range that could go stale. The surrounding shopping terms stay the same.
