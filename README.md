@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Matching a watch to jewelry
+
+The women’s watch guide compares two 24 mm Hanowa models. One pairs a rose gold dial with a matching strap. The other combines a silver dial with a two-tone strap. The comparison describes colors and helps shoppers choose a style.
+
 ### Choosing a Rado watch
 
 The guide helps shoppers compare 39 mm and 36 mm cases against a watch that fits them well. It also explains how to compare prices by reference and condition. The FAQ clarifies that ceramic parts can still scratch.
