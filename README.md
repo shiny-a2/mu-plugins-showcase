@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Comparing Michael Kors watches
+
+The guide compares 26 mm and 40 mm cases against a watch the shopper already wears. The updated FAQ explains which features can affect price and why appearance alone cannot establish authenticity.
+
 ### Comparing Gucci watches
 
 The guide compares 27 mm and 35 mm cases and explains what an availability alert does. The pricing FAQ covers materials and model series, then shows why condition and documentation matter when comparing older watches.
