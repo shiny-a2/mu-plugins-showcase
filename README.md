@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Omax collection filters
+
+A misplaced Gucci dealership reference above the filters could make shoppers think they had opened the wrong collection. The new label identifies the women's and men's Omax models. The guide to older models and the product links stay in place.
+
 ### A clearer label for the Cartier collection
 
 The label above the filters now names the women's and men's Cartier models. It replaces an unrelated Gucci dealership reference that could confuse shoppers about which collection they were browsing.
