@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Comparing Gucci watches
+
+The guide compares 27 mm and 35 mm cases and explains what an availability alert does. The pricing FAQ covers materials and model series, then shows why condition and documentation matter when comparing older watches.
+
 ### Calvin Klein search and sharing previews
 
 The category description now guides shoppers to compare model codes, case sizes and prices. It avoids a blanket country-of-origin claim and keeps the comparison advice when the price summary refreshes.
