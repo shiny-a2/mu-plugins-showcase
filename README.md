@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Choosing a Rado watch
+
+The guide helps shoppers compare 39 mm and 36 mm cases against a watch that fits them well. It also explains how to compare prices by reference and condition. The FAQ clarifies that ceramic parts can still scratch.
+
 ### Checking the specifications of a Frederique Constant watch
 
 The collection guide directs shoppers to the water resistance entry for their chosen reference. It also explains how to match reference numbers before comparing prices across listings.
