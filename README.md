@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Checking the specifications of a Frederique Constant watch
+
+The collection guide directs shoppers to the water resistance entry for their chosen reference. It also explains how to match reference numbers before comparing prices across listings.
+
 ### Comparing Frederique Constant watches
 
 Shoppers can compare a 30 mm quartz watch with a 34 mm automatic model by reference number. The guide suggests measuring against a watch that already fits comfortably and links back to the wider collection.
