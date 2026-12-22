@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### A clearer label for the Omega collection
+
+The Omega collection includes bracelets alongside watches. A single product label replaces an unrelated Gucci dealership reference above the filters and fits all three pages, including the last page with a single item.
+
 ### Omax collection filters
 
 A misplaced Gucci dealership reference above the filters could make shoppers think they had opened the wrong collection. The new label identifies the women's and men's Omax models. The guide to older models and the product links stay in place.
