@@ -2,9 +2,9 @@
 
 ## December 22 updates
 
-### Pocket watch guide preview
+### Comparing pocket watches
 
-A draft buying guide helps readers compare similar pocket watches by condition and documented case material. A silver finish alone cannot identify the metal. An offline check confirms the edit leaves the surrounding sales terms untouched and can be reversed exactly. The draft is awaiting publication.
+The new guide explains why two pocket watches with a silver finish may have different case materials. Shoppers can compare similar watches in similar condition and look for documentation before drawing conclusions about material or age. The edit removes a price range that could go stale. The surrounding shopping terms stay the same.
 
 ### Installment directory 1.4.4
 
