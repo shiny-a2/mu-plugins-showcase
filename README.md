@@ -2,6 +2,10 @@
 
 ## December 22 updates
 
+### Comparing Frederique Constant watches
+
+Shoppers can compare a 30 mm quartz watch with a 34 mm automatic model by reference number. The guide suggests measuring against a watch that already fits comfortably and links back to the wider collection.
+
 ### Swatch collection navigation
 
 The label above the filters now identifies Swatch watch models. It covers both collaborations and the wider range, so shoppers can move past the first page without seeing an unrelated Gucci dealership reference.
