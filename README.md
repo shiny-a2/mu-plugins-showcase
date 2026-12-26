@@ -1,5 +1,11 @@
 # MU Plugins Showcase
 
+## December 26 updates
+
+### Showroom review · Desk 1.8.14
+
+Managers can find outstanding showroom counts without scrolling past completed reviews. The queue opens on records that still need attention and offers filters by day and brand. A separate view keeps the full history for the selected day. Existing branch permissions and approval steps stay in place.
+
 ## December 22 updates
 
 ### Archive filters 1.6.8-rc11 · Returning to the watch list
