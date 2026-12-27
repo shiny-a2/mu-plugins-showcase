@@ -1,5 +1,13 @@
 # MU Plugins Showcase
 
+## December 27 updates
+
+### Connecting online sales with store accounting · Test release
+
+The Windows connector checks paid web orders against the customer, product and warehouse records before submitting an invoice. When different locations supply the same order, each line keeps its actual stock location. Orders that cross separate accounting systems wait for review.
+
+In a simulated outage, the store recorded the sale but the reply never arrived. On the next run the connector found and verified the existing invoice, then linked its number to the order without creating a second sale. Installation and removal also passed on two Windows Server versions. A licensed test company is still needed before a live rollout.
+
 ## December 26 updates
 
 ### Showroom review · Desk 1.8.14
