@@ -6,6 +6,8 @@
 
 The Windows connector checks paid web orders against the customer, product and warehouse records before submitting an invoice. When different locations supply the same order, each line keeps its actual stock location. Orders that cross separate accounting systems wait for review.
 
+The compatibility check can flag a missing field before the connector reads customer or sales records. In a test with one renamed field, it identified the affected part of the catalog and cleared the other eight checks.
+
 In a simulated outage, the store recorded the sale but the reply never arrived. On the next run the connector found and verified the existing invoice, then linked its number to the order without creating a second sale. Installation and removal also passed on two Windows Server versions. A licensed test company is still needed before a live rollout.
 
 ## December 26 updates
