@@ -6,9 +6,11 @@
 
 The Windows connector checks paid web orders against the customer, product and warehouse records before submitting an invoice. When different locations supply the same order, each line keeps its actual stock location. Orders that cross separate accounting systems wait for review.
 
-A store can now pair a Windows installation with a verified setup file. An operator can pause incoming requests and look up the history of an order. A simulated partial refund returned just the units on the selected invoice line. A mismatched amount stopped the return. A corrected order retained the cancelled invoice reference.
+An operator can pair a store, pause incoming requests and check an order's history. In a test, the connector matched a buyer without a saved link by checking the account, mobile number and delivery address. A shared number or a changed address stopped the invoice. Replaying a counter sale created no extra sale or contact.
 
-The preview also checks mapped stock and identified counter sales. Replaying the same sale in a test created one retail record and one customer contact. A stock update left another branch untouched and held an increase against an open web reservation. The Excel report distinguishes receipts and settlements from accounting vouchers that still need independent evidence.
+A refund can arrive in stages when two warehouses supplied the same item. In one simulation, the Excel report linked each refund to its original warehouse and invoice line. In another, the connection dropped after the second return. The connector verified the existing document on the next attempt without submitting it twice. An unclear warehouse split waited for review.
+
+The connector can also attach an accounting voucher issued after the sale. It checks the invoice link and balanced amounts independently of the payment receipt. Tests rejected conflicting documents and kept an open web reservation from being counted as available stock.
 
 The compatibility check can flag a missing field before the connector reads customer or sales records. In a test with one renamed field, it identified the affected part of the catalog and cleared the other eight checks.
 
