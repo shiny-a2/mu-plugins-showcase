@@ -1,5 +1,15 @@
 # MU Plugins Showcase
 
+## December 28 updates
+
+### Checking what came back to each warehouse · Test release
+
+A shop can refund a payment while the buyer still has the item. The accounting connector now checks the returned items against the quantities WooCommerce restored at each location. An unclear split waits for review.
+
+On a temporary WooCommerce store, a test order drew one unit from each of two warehouses. Two separate refunds restored exactly one unit to each warehouse. The same checks passed with both WooCommerce order storage modes. The accounting responses were simulated.
+
+Separate outage tests distinguished a connection loss before final approval from a lost response after approval. The first case resumed the checks. The second could only look for an existing invoice. An unrelated order from a previous installation also stayed on hold without blocking the queue.
+
 ## December 27 updates
 
 ### Connecting online sales with store accounting · Test release
