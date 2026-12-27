@@ -6,7 +6,9 @@
 
 The Windows connector checks paid web orders against the customer, product and warehouse records before submitting an invoice. When different locations supply the same order, each line keeps its actual stock location. Orders that cross separate accounting systems wait for review.
 
-Each store can pair its own Windows installation in preview mode. A mismatched website is rejected. The connector can also check a cancelled order or a fully refunded sale against the original invoice before requesting a reversal. Partial refunds wait for review. An Excel report links each confirmed operation to the original invoice and flags accounting checks that still require evidence.
+A store can now pair a Windows installation with a verified setup file. An operator can pause incoming requests and look up the history of an order. A simulated partial refund returned just the units on the selected invoice line. A mismatched amount stopped the return. A corrected order retained the cancelled invoice reference.
+
+The preview also checks mapped stock and identified counter sales. Replaying the same sale in a test created one retail record and one customer contact. A stock update left another branch untouched and held an increase against an open web reservation. The Excel report distinguishes receipts and settlements from accounting vouchers that still need independent evidence.
 
 The compatibility check can flag a missing field before the connector reads customer or sales records. In a test with one renamed field, it identified the affected part of the catalog and cleared the other eight checks.
 
