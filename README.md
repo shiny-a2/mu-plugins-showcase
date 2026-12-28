@@ -2,6 +2,12 @@
 
 ## December 28 updates
 
+### More focused watch filters · 1.6.8-rc12
+
+Shoppers browsing a watch category see options relevant to watches. Seven jewellery groups no longer crowd the default list on the main watch page. A shared link with an existing selection keeps that selection available. Mixed categories retain their choices.
+
+Browser checks on mobile and desktop found the same product links in the same order before and after the update. The jewellery page kept its full set of filters.
+
 ### Matching a counter sale to the right customer
 
 Some stores keep phone numbers in a separate contact list. The connector can now use the primary mobile from that list. If the number also belongs to another customer, even as a secondary contact, the sale stays on hold for review.
