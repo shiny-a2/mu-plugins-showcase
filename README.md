@@ -2,6 +2,12 @@
 
 ## December 28 updates
 
+### Catching conflicting receipts
+
+A cashier can see the same total on two different baskets. The connector checks the original items, quantities and prices before treating a repeated invoice as a duplicate. It also flags a payment reference that appears under a second invoice number.
+
+In an isolated test, a missing receipt held one sale while the following sale went through. The first sale was picked up on a later pass once the receipt was complete. Reassigning a customer link in the test store kept the purchase, tier credit, rewards and receipt notification out of the other account. Live verification is pending.
+
 ### A counter purchase in the customer’s club history
 
 A paid store invoice can now appear in the customer’s CRM history and count toward their club tier. The club applies its usual points rules. A buyer without a verified membership keeps a purchase record without an automatic account or points grant.
