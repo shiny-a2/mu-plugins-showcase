@@ -2,6 +2,12 @@
 
 ## December 28 updates
 
+### Matching a counter sale to the right customer
+
+Some stores keep phone numbers in a separate contact list. The connector can now use the primary mobile from that list. If the number also belongs to another customer, even as a secondary contact, the sale stays on hold for review.
+
+In synthetic tests, the store received the same sale details from both supported contact layouts. The connector also flagged possible accounting documents without attaching them when the relationship to the invoice could not be verified. Live accounting checks remain pending.
+
 ### Checking what came back to each warehouse · Test release
 
 A shop can refund a payment while the buyer still has the item. The accounting connector now checks the returned items against the quantities WooCommerce restored at each location. An unclear split waits for review.
