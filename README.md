@@ -1,5 +1,9 @@
 # MU Plugins Showcase
 
+## December 29 preview
+
+A local operator-card prototype lets staff review Persian note drafts before saving. Cancelling preserves typed text. Browser tests used synthetic input and simulated saves. No speech engine, microphone capture or live rollout is included.
+
 ## December 28 updates
 
 ### Catching conflicting receipts
