@@ -2,6 +2,8 @@
 
 ## December 29 preview
 
+The operator page now loads the revised local preview that requires note-specific permission. Browser checks on synthetic cards verified that ordinary typing still works with the preview disabled.
+
 A local operator-card prototype lets staff review Persian note drafts before saving. Cancelling preserves typed text. Browser tests used synthetic input and simulated saves. No speech engine, microphone capture or live rollout is included.
 
 ## December 28 updates
