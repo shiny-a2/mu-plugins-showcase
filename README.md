@@ -2,6 +2,14 @@
 
 ## December 28 updates
 
+### A counter purchase in the customer’s club history
+
+A paid store invoice can now appear in the customer’s CRM history and count toward their club tier. The club applies its usual points rules. A buyer without a verified membership keeps a purchase record without an automatic account or points grant.
+
+In an isolated store, sending the same invoice twice and running the points calculation twice produced one purchase and one grant. Conflicting customer details and a stopped club schedule held the sale for review. Live store verification is pending.
+
+The staff app refreshes the open customer card, sales report, club list and stock view without discarding an unfinished count. A guest receipt stays separate if someone registers the same phone later. Browser tests exercised reconnection, delayed replies and access changes in both themes on phone and desktop layouts.
+
 ### More focused watch filters · 1.6.8-rc12
 
 Shoppers browsing a watch category see options relevant to watches. Seven jewellery groups no longer crowd the default list on the main watch page. A shared link with an existing selection keeps that selection available. Mixed categories retain their choices.
