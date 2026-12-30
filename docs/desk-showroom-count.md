@@ -17,3 +17,9 @@ Staff see the units assigned to their branch, the regular price and a separate s
 Individual requests and brand counts appear in the assigned reviewers’ Desk inboxes. Opening a notification takes the reviewer to the relevant count or brand. One approval applies the change. Retrying an approved request leaves stock and prices intact.
 
 An isolated WooCommerce installation verified the payable price and the quantity remaining at the other branch. Browser checks covered the photo viewer, reviewer notifications, approval and rejection in both themes at mobile and desktop widths. After deployment we checked the effective branch permissions, inbox availability and device notification schedule on the running site.
+
+## Manager-approved showroom discounts
+
+Staff can propose a discount from the product card in the showroom count view. The form shows the regular price and accepts either a percentage or the final selling price. The manager sees the current and proposed prices before deciding. An approved request updates the sale price while preserving the regular price and stock count. Scheduled promotions continue to use their existing workflow.
+
+This update reduces the need to leave the showroom view while keeping approval and a decision history. The seller and reviewer flows were tested with synthetic data at mobile and desktop widths in light and dark themes. The deployed Desk assets and sign-in guard were verified. No live item was discounted solely for testing.
